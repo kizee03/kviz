@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Quizzer</h1>
+  <p>Кратак квиз знања са категоријама</p>
+</header>
+<main>
+  <section id="setup">
+    <h2>Покрени квиз</h2>
+    <label>Име
+      <input id="player" type="text" placeholder="Унеси име">
+    </label>
+    <label>Категорија
+      <select id="category">
+        <option>Опште</option>
+        <option>Наука</option>
+        <option>Спорт</option>
+      </select>
+    </label>
+    <button id="start">Почни</button>
+    <div id="welcome"></div>
+  </section>
+
+  <section id="game" class="hidden">
+    <h2 id="qTitle">Питање</h2>
+    <div id="question"></div>
+    <ul id="answers"></ul>
+    <button id="submit" disabled>Потврди</button>
+    <button id="next" disabled>Следеће</button>
+    <div id="result"></div>
+  </section>
+
+  <section id="summary" class="hidden">
+    <h2>Резултат</h2>
+    <div id="score"></div>
+    <button id="restart">Поново</button>
+  </section>
+</main>
+<footer>
+  <small>&copy; Quizzer</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
